@@ -12,11 +12,11 @@ Remove duplicate rows from a CSV by the columns you choose (or the whole row), t
 
 Turn a CSV of trips (date, odometer start and end, purpose) into monthly mileage totals and a cost at the per-mile rate you set. Exact decimals, bad rows skipped and listed, no tax rules claimed. Runs on your computer with no account and no upload. Python 3, no installs. Includes tests.
 
-### [Photo Folder Date Sorter: Organize Photos & Videos by Year and Month (Offline Py](https://kaizenai.duckdns.org/toolbox/photo_date_sorter)
+### [Photo Folder Date Sorter: Organize Photos & Videos by Year and Month (Offline Py](https://rohanalakhana.gumroad.com/l/jpohxm)
 
 Point it at a messy folder and it files every photo and video into year and month folders. Dry run by default so you see exactly what would move; one flag applies it. Never overwrites a file (name clashes get a number), leaves non-photo files alone, and safe to run twice. Runs on your computer with no upload. Python 3, no installs. Includes tests.
 
-### [Invoice Batch Toolkit: CSV to Printable Invoices + Late-Fee Report (Offline Pyth](https://kaizenai.duckdns.org/toolbox/invoice_batch_toolkit)
+### [Invoice Batch Toolkit: CSV to Printable Invoices + Late-Fee Report (Offline Pyth](https://rohanalakhana.gumroad.com/l/hbrism)
 
 Turn one CSV of billable lines into a clean, printable HTML invoice for each invoice number, plus an overdue report showing days late and a simple late fee. Tax by percent, money handled with exact decimals, client text safely escaped. Runs on your computer with no account and no upload. Python 3, no installs. Includes a sample CSV and tests.
 
