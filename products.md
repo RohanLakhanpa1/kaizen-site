@@ -28,11 +28,11 @@ Turn one CSV of billable lines into a clean, printable HTML invoice for each inv
 
 8 print-ready wall-art designs, instant PDF download, print at home or at any print shop (US Letter). Original typographic art, not AI photo generation.
 
-### [GitHub Actions Starter Pack: CI, Docker Publish, Stale-Issue Cleanup & Dependabo](https://kaizenai.duckdns.org/toolbox/github_actions_starter_pack)
+### [GitHub Actions Starter Pack: CI, Docker Publish, Stale-Issue Cleanup & Dependabo](https://rohanalakhana.gumroad.com/l/fizmpt)
 
 Four production-ready GitHub Actions workflows plus Dependabot config for a typical Python repo: multi-version CI (lint + test matrix across 3.10/3.11/3.12), Docker build-and-publish to GitHub Container Registry on version tags, automatic stale-issue/PR cleanup, and weekly grouped dependency-update PRs. No paid services, no secrets to create -- everything runs on GitHub's own free-tier runners using the repo's built-in token. Copy the .github/ folder in, commit, done.
 
-### [EU AI Act Readiness Pack: AI Inventory Template, Risk-Tier Checklist & Staff Tra](https://kaizenai.duckdns.org/toolbox/eu_ai_act_readiness_pack)
+### [EU AI Act Readiness Pack: AI Inventory Template, Risk-Tier Checklist & Staff Tra](https://rohanalakhana.gumroad.com/l/qtwntx)
 
 A starting-point organizing kit for small and mid-size organizations using AI tools: a CSV template to inventory every AI system you use, a plain-language walk-through of the Act's risk tiers to prepare for a real legal review (not a substitute for one), and a reusable 3-session outline for the Article 4 staff AI-literacy training. Clearly labeled throughout as not legal advice -- it organizes the facts so your conversation with counsel is faster and cheaper, it does not classify anything for yo
 
