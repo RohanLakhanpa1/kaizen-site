@@ -24,7 +24,7 @@ Turn a messy business list you already have into a clean one: normalise phones a
 
 Watch regulation, policy, pricing or job pages and see exactly which lines were added or removed since last time, with an optional keyword filter to ignore cosmetic edits. Only visits pages you add. Runs on your computer, Python 3, no installs. Includes tests.
 
-### [Price & Stock Watcher: Alerts on Price Drops, Target Prices and Restocks (Offlin](https://kaizenai.duckdns.org/toolbox/price_stock_watcher)
+### [Price & Stock Watcher: Alerts on Price Drops, Target Prices and Restocks (Offlin](https://rohanalakhana.gumroad.com/l/yhmsit)
 
 Track product pages and get told when the price drops, hits your target or the item is back in stock. Reads standard product data from the page, keeps a history, only visits pages you add. Runs on your computer, Python 3, no installs. Includes tests.
 
