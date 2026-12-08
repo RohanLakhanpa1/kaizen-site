@@ -4,6 +4,134 @@ title: Products
 permalink: /products/
 ---
 
+### [Mail Merge Drafts: Personalised Draft Files from a Template and CSV, Sends Nothi](https://rohanalakhana.gumroad.com/l/xjrnku)
+
+Write a template with placeholders, give it a CSV, get one reviewable draft per row. Reports missing values before writing anything so you never ship an empty name. Sends nothing. Runs on your computer, Python 3, no installs. Includes tests.
+
+### [Exam Study Planner: Day-by-Day Plan Weighted by Difficulty and Exam Date (Offlin](https://rohanalakhana.gumroad.com/l/qwkwij)
+
+List your subjects, exam dates and difficulty and get a day-by-day plan that gives harder and sooner subjects more time, keeps rest days and boosts the subject whose exam is tomorrow. Runs on your computer, Python 3, no installs. Includes tests.
+
+### [Flashcard Maker: CSV to Flip-Card Study Page and Terminal Quiz (Offline Python)](https://rohanalakhana.gumroad.com/l/oyium)
+
+Turn a CSV of questions and answers into a study page you open in any browser (tap to flip, shuffle, mark known) or quiz yourself in the terminal with a score. Your cards never leave your computer. Python 3, no installs. Includes tests.
+
+### [Lead List Builder: Clean, Dedupe, Score and Split Your Business List (Offline Py](https://rohanalakhana.gumroad.com/l/qimkh)
+
+Turn a messy business list you already have into a clean one: normalise phones and websites, drop duplicates, score completeness, flag what is missing and split by category or city. Does not scrape anyone. Runs on your computer, Python 3, no installs. Includes tests.
+
+### [Page Change Watcher: See Exactly What Changed on Rules, Terms and Pricing Pages](https://kaizenai.duckdns.org/toolbox/page_change_watcher)
+
+Watch regulation, policy, pricing or job pages and see exactly which lines were added or removed since last time, with an optional keyword filter to ignore cosmetic edits. Only visits pages you add. Runs on your computer, Python 3, no installs. Includes tests.
+
+### [Price & Stock Watcher: Alerts on Price Drops, Target Prices and Restocks (Offlin](https://kaizenai.duckdns.org/toolbox/price_stock_watcher)
+
+Track product pages and get told when the price drops, hits your target or the item is back in stock. Reads standard product data from the page, keeps a history, only visits pages you add. Runs on your computer, Python 3, no installs. Includes tests.
+
+### [CSV Column Profiler: Types, Blanks, Stats and Problems per Column (Offline Pytho](https://kaizenai.duckdns.org/toolbox/csv_column_profiler)
+
+Know what is in a CSV before you trust it: per-column type, blanks, distinct values, min/max/mean/median, top repeated values, warnings for mixed types and stray spaces, and a duplicate-row count. Runs on your computer, Python 3, no installs. Includes tests.
+
+### [Recipe Scaler: Resize Any Recipe to New Servings with Kitchen Fractions (Offline](https://kaizenai.duckdns.org/toolbox/recipe_scaler)
+
+Scale a recipe text file to more or fewer servings. Understands fractions, mixed numbers and decimals and prints neat kitchen fractions; lines without a quantity are left alone. Runs on your computer, Python 3, no installs. Includes tests.
+
+### [Color Contrast Checker: WCAG AA/AAA Ratios for Single Pairs or a CSV (Offline Py](https://kaizenai.duckdns.org/toolbox/color_contrast_checker)
+
+Check text and background colors against WCAG accessibility rules: contrast ratio and pass/fail for AA and AAA, normal and large text, for one pair or a whole CSV of pairs. Runs on your computer, Python 3, no installs. Includes tests.
+
+### [Markdown TOC Builder: Keep a Linked Table of Contents in Your README (Offline Py](https://kaizenai.duckdns.org/toolbox/markdown_toc_builder)
+
+Insert or refresh a linked table of contents in any Markdown file with GitHub-style anchors. Ignores code blocks, handles duplicate headings, safe to run repeatedly. Runs on your computer, Python 3, no installs. Includes tests.
+
+### [Loan Amortization Schedule: Monthly Payment, Full Schedule and Extra-Payment Sav](https://kaizenai.duckdns.org/toolbox/loan_amortization_schedule)
+
+Principal, rate and term in; monthly payment, a month-by-month CSV that ends at zero, and the interest and time saved by paying extra out. Runs on your computer, Python 3, no installs. Educational, not financial advice. Includes tests.
+
+### [A/B Test Calculator: Is B Really Better? P-Value, Lift and Sample Size (Offline](https://kaizenai.duckdns.org/toolbox/ab_test_calculator)
+
+Enter visitors and conversions for A and B and get both rates, the relative lift and a two-sided z-test p-value, plus how many visitors each variant needs before you start. Runs on your computer, Python 3, no installs. Includes tests.
+
+### [GPA Calculator: Semester, Cumulative, Weighted and Target GPA (Offline Python)](https://kaizenai.duckdns.org/toolbox/gpa_calculator)
+
+Semester and cumulative GPA from a CSV of courses, optional weighted honors/AP/IB, and the average you need next term to hit a target GPA. Runs on your computer, Python 3, no installs. Includes tests.
+
+### [Shared Expense Splitter: Who Owes Whom, Fewest Payments (Offline Python)](https://kaizenai.duckdns.org/toolbox/shared_expense_splitter)
+
+Enter who paid what for a trip, flat or group dinner and get the fewest payments that settle everyone, including uneven shares. Runs on your computer, Python 3, no installs. Includes tests.
+
+### [Readability Checker: Flesch Score, Grade Level, Long Sentences, Repeated Words (](https://kaizenai.duckdns.org/toolbox/readability_checker)
+
+Check any text file for word count, reading time, Flesch reading ease, approximate grade level, overlong sentences and overused words. Private: nothing is uploaded. Python 3, no installs. Includes tests.
+
+### [Email List Cleaner: Dedupe, Fix Typos, Flag Bad Addresses (Offline Python, Forma](https://kaizenai.duckdns.org/toolbox/email_list_cleaner)
+
+Tidy a CSV of email addresses before import: trim, lowercase, remove duplicates, flag invalid format, suggest fixes for typo domains like gmial.com, flag role addresses. Format check only: contacts no server, sends nothing. Python 3, no installs. Includes tests.
+
+### [Quote Builder: CSV Line Items to a Printable Client Quote (Offline Python)](https://kaizenai.duckdns.org/toolbox/quote_builder)
+
+Turn a CSV of line items into a clean printable quote with subtotal, discount, tax, total and a validity date. Open it in a browser and print to PDF. Runs on your computer, Python 3, no installs. Includes tests.
+
+### [JSON to CSV Converter: Flatten Nested JSON for Excel and Back (Offline Python)](https://kaizenai.duckdns.org/toolbox/json_csv_converter)
+
+Turn API or export JSON into a spreadsheet and back again. Nested objects become columns, lists are preserved, records with different keys get the union of columns. Runs on your computer, Python 3, no installs. Includes tests.
+
+### [Bulk File Renamer: Safe Pattern Renaming with Dry Run and Undo (Offline Python)](https://kaizenai.duckdns.org/toolbox/bulk_file_renamer)
+
+Rename a folder of files by find/replace, regex, lowercase, spaces, prefix, suffix or numbering. Dry run by default, never overwrites, writes an undo script. Runs on your computer, Python 3, no installs. Includes tests.
+
+### [CSV Split & Merge: Open Files Too Big for Excel, Combine Exports (Offline Python](https://kaizenai.duckdns.org/toolbox/csv_split_merge_toolkit)
+
+Split a huge CSV into Excel-sized parts with the header repeated, or merge many exports into one with a source-file column. Streams row by row, handles quoted commas, refuses mismatched columns. Runs on your computer, Python 3, no installs. Includes tests.
+
+### [Reminder Calendar Builder: CSV of Renewals and Deadlines to a Calendar File (Off](https://kaizenai.duckdns.org/toolbox/reminder_calendar_builder)
+
+Turn a CSV of renewals, deadlines or birthdays into one .ics file for Google, Apple or Outlook calendar, with an alert days before each. Stable IDs so re-importing never duplicates. Runs on your computer, Python 3, no installs. Includes tests.
+
+### [Meeting Action-Item Extractor: Notes to Owner/Task/Due CSV (Offline Python, No A](https://kaizenai.duckdns.org/toolbox/meeting_action_extractor)
+
+Paste meeting notes into a text file and get a CSV checklist of who does what by when. Understands 'Sam to send the report by Friday', 'ACTION: Priya - update pricing (due 2026-03-10)', checkboxes and @owners. Rule-based, nothing is uploaded, Python 3, no installs. Includes tests.
+
+### [UTM Link Builder: Bulk-Tag Campaign Links from a CSV (Offline Python)](https://kaizenai.duckdns.org/toolbox/utm_link_builder)
+
+Turn a CSV of links into clean UTM-tagged URLs in seconds. Lowercases and cleans values so reports do not split one campaign into several, keeps existing query strings, flags missing fields. Runs on your computer, Python 3, no installs. Includes tests.
+
+### [SRT Subtitle Toolkit: Shift, Fix Drift, Convert to Text or WebVTT (Offline Pytho](https://kaizenai.duckdns.org/toolbox/srt_subtitle_toolkit)
+
+Fix subtitle files without installing anything: shift timing, correct drift with a two-point resync, convert SRT to plain text or WebVTT, and check for overlaps. Runs on your computer, Python 3, no installs. Includes tests.
+
+### [Resume Keyword Matcher: See Which Job-Posting Terms Your Resume Is Missing (Offl](https://kaizenai.duckdns.org/toolbox/resume_keyword_matcher)
+
+Compare your resume with a job posting and see which important terms you cover, which are missing, and a coverage score. Private: both files stay on your computer. No account, no AI, Python 3, no installs. Includes tests.
+
+### [Resale Profit Calculator: Real Profit After Etsy, eBay and Payment Fees (Offline](https://kaizenai.duckdns.org/toolbox/resale_profit_calculator)
+
+Feed it a CSV of what you sell and see fees, real profit, margin and the lowest price that still hits your target margin. Presets for Etsy, eBay, Poshmark, Depop and your own site; edit them as fees change. Runs on your computer, no account, no upload. Python 3, no installs. Includes tests.
+
+### [Payment Reminder Drafts: Unpaid Invoices CSV to Polite Reminder Emails (Offline](https://kaizenai.duckdns.org/toolbox/payment_reminder_drafts)
+
+Turn a CSV of unpaid invoices into ready-to-send reminder emails, friendly at first, firmer at 15 days and final at 45. One text file per invoice; nothing is sent, you review each one. Runs on your computer with no account and no upload. Python 3, no installs. Includes tests.
+
+### [Debt Payoff Planner: Snowball vs Avalanche for Your Own Debts (Offline Python)](https://kaizenai.duckdns.org/toolbox/debt_payoff_planner)
+
+Enter your debts (balance, APR, minimum payment) and a monthly budget to see months to debt-free and total interest for the snowball and avalanche methods. Arithmetic only, not financial advice. Runs on your computer, nothing uploaded. Python 3, no installs. Includes tests.
+
+### [Timesheet Summary: Work Sessions CSV to Hours and Amount per Client (Offline Pyt](https://kaizenai.duckdns.org/toolbox/timesheet_summary)
+
+Turn a CSV of work sessions (date, client, start and end time) into hours per client and an amount at your hourly rate. Handles sessions past midnight, lists bad rows. Runs on your computer with no account and no upload. Python 3, no installs. Includes tests.
+
+### [Freelance Rate Calculator: Hourly and Day Rate from Your Income Goal (Offline Py](https://kaizenai.duckdns.org/toolbox/freelance_rate_calculator)
+
+Enter the take-home you want, yearly costs, weeks off, hours and billable share, and get the hourly and day rate you need. Exact decimals; you choose the set-aside percent and no tax rule is assumed. Runs on your computer. Python 3, no installs. Includes tests.
+
+### [CSV to vCard: Import a Contacts Spreadsheet into Your Phone (Offline Python)](https://kaizenai.duckdns.org/toolbox/csv_to_vcard)
+
+Turn a contacts CSV with name, email, phone and company into one .vcf file that phones and mail apps import. Special characters handled, rows without a name skipped and counted. Runs on your computer with no account and no upload. Python 3, no installs. Includes tests.
+
+### [Expense Categorizer: Bank CSV to Monthly Category Totals (Offline Python)](https://kaizenai.duckdns.org/toolbox/expense_categorizer)
+
+Sort a bank or card CSV into groceries, fuel, dining, subscriptions, utilities or your own keyword categories and see monthly totals. Exact decimals, bad rows skipped and listed. Runs on your computer with no account and no upload. Python 3, no installs. Includes tests.
+
 ### [CSV Dedupe & Tidy: Remove Duplicate Rows and Trim Spaces (Offline Python)](https://rohanalakhana.gumroad.com/l/wrgjms)
 
 Remove duplicate rows from a CSV by the columns you choose (or the whole row), trim stray spaces and drop blank rows. Keeps the first of each group and writes a new file, so your original is never changed. Runs on your computer with no account and no upload. Python 3, no installs. Includes tests.
