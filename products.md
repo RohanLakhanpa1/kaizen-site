@@ -28,7 +28,7 @@ Watch regulation, policy, pricing or job pages and see exactly which lines were 
 
 Track product pages and get told when the price drops, hits your target or the item is back in stock. Reads standard product data from the page, keeps a history, only visits pages you add. Runs on your computer, Python 3, no installs. Includes tests.
 
-### [CSV Column Profiler: Types, Blanks, Stats and Problems per Column (Offline Pytho](https://kaizenai.duckdns.org/toolbox/csv_column_profiler)
+### [CSV Column Profiler: Types, Blanks, Stats and Problems per Column (Offline Pytho](https://rohanalakhana.gumroad.com/l/tmltti)
 
 Know what is in a CSV before you trust it: per-column type, blanks, distinct values, min/max/mean/median, top repeated values, warnings for mixed types and stray spaces, and a duplicate-row count. Runs on your computer, Python 3, no installs. Includes tests.
 
