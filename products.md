@@ -92,7 +92,7 @@ Turn a CSV of renewals, deadlines or birthdays into one .ics file for Google, Ap
 
 Paste meeting notes into a text file and get a CSV checklist of who does what by when. Understands 'Sam to send the report by Friday', 'ACTION: Priya - update pricing (due 2026-03-10)', checkboxes and @owners. Rule-based, nothing is uploaded, Python 3, no installs. Includes tests.
 
-### [UTM Link Builder: Bulk-Tag Campaign Links from a CSV (Offline Python)](https://kaizenai.duckdns.org/toolbox/utm_link_builder)
+### [UTM Link Builder: Bulk-Tag Campaign Links from a CSV (Offline Python)](https://rohanalakhana.gumroad.com/l/toopkf)
 
 Turn a CSV of links into clean UTM-tagged URLs in seconds. Lowercases and cleans values so reports do not split one campaign into several, keeps existing query strings, flags missing fields. Runs on your computer, Python 3, no installs. Includes tests.
 
