@@ -96,7 +96,7 @@ Paste meeting notes into a text file and get a CSV checklist of who does what by
 
 Turn a CSV of links into clean UTM-tagged URLs in seconds. Lowercases and cleans values so reports do not split one campaign into several, keeps existing query strings, flags missing fields. Runs on your computer, Python 3, no installs. Includes tests.
 
-### [SRT Subtitle Toolkit: Shift, Fix Drift, Convert to Text or WebVTT (Offline Pytho](https://rohanalakhana.gumroad.com/l/spdqil)
+### [SRT Subtitle Toolkit: Shift, Fix Drift, Convert to Text or WebVTT (Offline Pytho](https://kaizenai.duckdns.org/toolbox/srt_subtitle_toolkit)
 
 Fix subtitle files without installing anything: shift timing, correct drift with a two-point resync, convert SRT to plain text or WebVTT, and check for overlaps. Runs on your computer, Python 3, no installs. Includes tests.
 
