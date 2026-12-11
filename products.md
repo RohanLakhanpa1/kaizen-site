@@ -28,39 +28,39 @@ Watch regulation, policy, pricing or job pages and see exactly which lines were 
 
 Track product pages and get told when the price drops, hits your target or the item is back in stock. Reads standard product data from the page, keeps a history, only visits pages you add. Runs on your computer, Python 3, no installs. Includes tests.
 
-### [CSV Column Profiler: Types, Blanks, Stats and Problems per Column (Offline Pytho](https://rohanalakhana.gumroad.com/l/tmltti)
+### [CSV Column Profiler: Types, Blanks, Stats and Problems per Column (Offline Pytho](https://rohanalakhana.gumroad.com/l/gpqxub)
 
 Know what is in a CSV before you trust it: per-column type, blanks, distinct values, min/max/mean/median, top repeated values, warnings for mixed types and stray spaces, and a duplicate-row count. Runs on your computer, Python 3, no installs. Includes tests.
 
-### [Recipe Scaler: Resize Any Recipe to New Servings with Kitchen Fractions (Offline](https://kaizenai.duckdns.org/toolbox/recipe_scaler)
+### [Recipe Scaler: Resize Any Recipe to New Servings with Kitchen Fractions (Offline](https://rohanalakhana.gumroad.com/l/biypng)
 
 Scale a recipe text file to more or fewer servings. Understands fractions, mixed numbers and decimals and prints neat kitchen fractions; lines without a quantity are left alone. Runs on your computer, Python 3, no installs. Includes tests.
 
-### [Color Contrast Checker: WCAG AA/AAA Ratios for Single Pairs or a CSV (Offline Py](https://kaizenai.duckdns.org/toolbox/color_contrast_checker)
+### [Color Contrast Checker: WCAG AA/AAA Ratios for Single Pairs or a CSV (Offline Py](https://rohanalakhana.gumroad.com/l/kkekii)
 
 Check text and background colors against WCAG accessibility rules: contrast ratio and pass/fail for AA and AAA, normal and large text, for one pair or a whole CSV of pairs. Runs on your computer, Python 3, no installs. Includes tests.
 
-### [Markdown TOC Builder: Keep a Linked Table of Contents in Your README (Offline Py](https://kaizenai.duckdns.org/toolbox/markdown_toc_builder)
+### [Markdown TOC Builder: Keep a Linked Table of Contents in Your README (Offline Py](https://rohanalakhana.gumroad.com/l/ebpspz)
 
 Insert or refresh a linked table of contents in any Markdown file with GitHub-style anchors. Ignores code blocks, handles duplicate headings, safe to run repeatedly. Runs on your computer, Python 3, no installs. Includes tests.
 
-### [Loan Amortization Schedule: Monthly Payment, Full Schedule and Extra-Payment Sav](https://kaizenai.duckdns.org/toolbox/loan_amortization_schedule)
+### [Loan Amortization Schedule: Monthly Payment, Full Schedule and Extra-Payment Sav](https://rohanalakhana.gumroad.com/l/ksevl)
 
 Principal, rate and term in; monthly payment, a month-by-month CSV that ends at zero, and the interest and time saved by paying extra out. Runs on your computer, Python 3, no installs. Educational, not financial advice. Includes tests.
 
-### [A/B Test Calculator: Is B Really Better? P-Value, Lift and Sample Size (Offline](https://kaizenai.duckdns.org/toolbox/ab_test_calculator)
+### [A/B Test Calculator: Is B Really Better? P-Value, Lift and Sample Size (Offline](https://rohanalakhana.gumroad.com/l/mjpftg)
 
 Enter visitors and conversions for A and B and get both rates, the relative lift and a two-sided z-test p-value, plus how many visitors each variant needs before you start. Runs on your computer, Python 3, no installs. Includes tests.
 
-### [GPA Calculator: Semester, Cumulative, Weighted and Target GPA (Offline Python)](https://kaizenai.duckdns.org/toolbox/gpa_calculator)
+### [GPA Calculator: Semester, Cumulative, Weighted and Target GPA (Offline Python)](https://rohanalakhana.gumroad.com/l/qlnkdu)
 
 Semester and cumulative GPA from a CSV of courses, optional weighted honors/AP/IB, and the average you need next term to hit a target GPA. Runs on your computer, Python 3, no installs. Includes tests.
 
-### [Shared Expense Splitter: Who Owes Whom, Fewest Payments (Offline Python)](https://kaizenai.duckdns.org/toolbox/shared_expense_splitter)
+### [Shared Expense Splitter: Who Owes Whom, Fewest Payments (Offline Python)](https://rohanalakhana.gumroad.com/l/mqrhhr)
 
 Enter who paid what for a trip, flat or group dinner and get the fewest payments that settle everyone, including uneven shares. Runs on your computer, Python 3, no installs. Includes tests.
 
-### [Readability Checker: Flesch Score, Grade Level, Long Sentences, Repeated Words (](https://kaizenai.duckdns.org/toolbox/readability_checker)
+### [Readability Checker: Flesch Score, Grade Level, Long Sentences, Repeated Words (](https://rohanalakhana.gumroad.com/l/xkfkrk)
 
 Check any text file for word count, reading time, Flesch reading ease, approximate grade level, overlong sentences and overused words. Private: nothing is uploaded. Python 3, no installs. Includes tests.
 
