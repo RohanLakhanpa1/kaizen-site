@@ -88,7 +88,7 @@ Split a huge CSV into Excel-sized parts with the header repeated, or merge many 
 
 Turn a CSV of renewals, deadlines or birthdays into one .ics file for Google, Apple or Outlook calendar, with an alert days before each. Stable IDs so re-importing never duplicates. Runs on your computer, Python 3, no installs. Includes tests.
 
-### [Meeting Action-Item Extractor: Notes to Owner/Task/Due CSV (Offline Python, No A](https://kaizenai.duckdns.org/toolbox/meeting_action_extractor)
+### [Meeting Action-Item Extractor: Notes to Owner/Task/Due CSV (Offline Python, No A](https://rohanalakhana.gumroad.com/l/lmkgnu)
 
 Paste meeting notes into a text file and get a CSV checklist of who does what by when. Understands 'Sam to send the report by Friday', 'ACTION: Priya - update pricing (due 2026-03-10)', checkboxes and @owners. Rule-based, nothing is uploaded, Python 3, no installs. Includes tests.
 
