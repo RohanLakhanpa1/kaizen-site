@@ -76,15 +76,15 @@ Turn a CSV of line items into a clean printable quote with subtotal, discount, t
 
 Turn API or export JSON into a spreadsheet and back again. Nested objects become columns, lists are preserved, records with different keys get the union of columns. Runs on your computer, Python 3, no installs. Includes tests.
 
-### [Bulk File Renamer: Safe Pattern Renaming with Dry Run and Undo (Offline Python)](https://kaizenai.duckdns.org/toolbox/bulk_file_renamer)
+### [Bulk File Renamer: Safe Pattern Renaming with Dry Run and Undo (Offline Python)](https://rohanalakhana.gumroad.com/l/xgeqxyz)
 
 Rename a folder of files by find/replace, regex, lowercase, spaces, prefix, suffix or numbering. Dry run by default, never overwrites, writes an undo script. Runs on your computer, Python 3, no installs. Includes tests.
 
-### [CSV Split & Merge: Open Files Too Big for Excel, Combine Exports (Offline Python](https://kaizenai.duckdns.org/toolbox/csv_split_merge_toolkit)
+### [CSV Split & Merge: Open Files Too Big for Excel, Combine Exports (Offline Python](https://rohanalakhana.gumroad.com/l/bkvcxv)
 
 Split a huge CSV into Excel-sized parts with the header repeated, or merge many exports into one with a source-file column. Streams row by row, handles quoted commas, refuses mismatched columns. Runs on your computer, Python 3, no installs. Includes tests.
 
-### [Reminder Calendar Builder: CSV of Renewals and Deadlines to a Calendar File (Off](https://kaizenai.duckdns.org/toolbox/reminder_calendar_builder)
+### [Reminder Calendar Builder: CSV of Renewals and Deadlines to a Calendar File (Off](https://rohanalakhana.gumroad.com/l/lgkwfa)
 
 Turn a CSV of renewals, deadlines or birthdays into one .ics file for Google, Apple or Outlook calendar, with an alert days before each. Stable IDs so re-importing never duplicates. Runs on your computer, Python 3, no installs. Includes tests.
 
