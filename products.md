@@ -64,15 +64,15 @@ Enter who paid what for a trip, flat or group dinner and get the fewest payments
 
 Check any text file for word count, reading time, Flesch reading ease, approximate grade level, overlong sentences and overused words. Private: nothing is uploaded. Python 3, no installs. Includes tests.
 
-### [Email List Cleaner: Dedupe, Fix Typos, Flag Bad Addresses (Offline Python, Forma](https://kaizenai.duckdns.org/toolbox/email_list_cleaner)
+### [Email List Cleaner: Dedupe, Fix Typos, Flag Bad Addresses (Offline Python, Forma](https://rohanalakhana.gumroad.com/l/vhoreu)
 
 Tidy a CSV of email addresses before import: trim, lowercase, remove duplicates, flag invalid format, suggest fixes for typo domains like gmial.com, flag role addresses. Format check only: contacts no server, sends nothing. Python 3, no installs. Includes tests.
 
-### [Quote Builder: CSV Line Items to a Printable Client Quote (Offline Python)](https://kaizenai.duckdns.org/toolbox/quote_builder)
+### [Quote Builder: CSV Line Items to a Printable Client Quote (Offline Python)](https://rohanalakhana.gumroad.com/l/wjqblt)
 
 Turn a CSV of line items into a clean printable quote with subtotal, discount, tax, total and a validity date. Open it in a browser and print to PDF. Runs on your computer, Python 3, no installs. Includes tests.
 
-### [JSON to CSV Converter: Flatten Nested JSON for Excel and Back (Offline Python)](https://kaizenai.duckdns.org/toolbox/json_csv_converter)
+### [JSON to CSV Converter: Flatten Nested JSON for Excel and Back (Offline Python)](https://rohanalakhana.gumroad.com/l/bjoraj)
 
 Turn API or export JSON into a spreadsheet and back again. Nested objects become columns, lists are preserved, records with different keys get the union of columns. Runs on your computer, Python 3, no installs. Includes tests.
 
