@@ -96,7 +96,7 @@ Paste meeting notes into a text file and get a CSV checklist of who does what by
 
 Turn a CSV of links into clean UTM-tagged URLs in seconds. Lowercases and cleans values so reports do not split one campaign into several, keeps existing query strings, flags missing fields. Runs on your computer, Python 3, no installs. Includes tests.
 
-### [SRT Subtitle Toolkit: Shift, Fix Drift, Convert to Text or WebVTT (Offline Pytho](https://kaizenai.duckdns.org/toolbox/srt_subtitle_toolkit)
+### [SRT Subtitle Toolkit: Shift, Fix Drift, Convert to Text or WebVTT (Offline Pytho](https://rohanalakhana.gumroad.com/l/edsljq)
 
 Fix subtitle files without installing anything: shift timing, correct drift with a two-point resync, convert SRT to plain text or WebVTT, and check for overlaps. Runs on your computer, Python 3, no installs. Includes tests.
 
@@ -108,27 +108,27 @@ Compare your resume with a job posting and see which important terms you cover, 
 
 Feed it a CSV of what you sell and see fees, real profit, margin and the lowest price that still hits your target margin. Presets for Etsy, eBay, Poshmark, Depop and your own site; edit them as fees change. Runs on your computer, no account, no upload. Python 3, no installs. Includes tests.
 
-### [Payment Reminder Drafts: Unpaid Invoices CSV to Polite Reminder Emails (Offline](https://kaizenai.duckdns.org/toolbox/payment_reminder_drafts)
+### [Payment Reminder Drafts: Unpaid Invoices CSV to Polite Reminder Emails (Offline](https://rohanalakhana.gumroad.com/l/ebibn)
 
 Turn a CSV of unpaid invoices into ready-to-send reminder emails, friendly at first, firmer at 15 days and final at 45. One text file per invoice; nothing is sent, you review each one. Runs on your computer with no account and no upload. Python 3, no installs. Includes tests.
 
-### [Debt Payoff Planner: Snowball vs Avalanche for Your Own Debts (Offline Python)](https://kaizenai.duckdns.org/toolbox/debt_payoff_planner)
+### [Debt Payoff Planner: Snowball vs Avalanche for Your Own Debts (Offline Python)](https://rohanalakhana.gumroad.com/l/hzywix)
 
 Enter your debts (balance, APR, minimum payment) and a monthly budget to see months to debt-free and total interest for the snowball and avalanche methods. Arithmetic only, not financial advice. Runs on your computer, nothing uploaded. Python 3, no installs. Includes tests.
 
-### [Timesheet Summary: Work Sessions CSV to Hours and Amount per Client (Offline Pyt](https://kaizenai.duckdns.org/toolbox/timesheet_summary)
+### [Timesheet Summary: Work Sessions CSV to Hours and Amount per Client (Offline Pyt](https://rohanalakhana.gumroad.com/l/hefmy)
 
 Turn a CSV of work sessions (date, client, start and end time) into hours per client and an amount at your hourly rate. Handles sessions past midnight, lists bad rows. Runs on your computer with no account and no upload. Python 3, no installs. Includes tests.
 
-### [Freelance Rate Calculator: Hourly and Day Rate from Your Income Goal (Offline Py](https://kaizenai.duckdns.org/toolbox/freelance_rate_calculator)
+### [Freelance Rate Calculator: Hourly and Day Rate from Your Income Goal (Offline Py](https://rohanalakhana.gumroad.com/l/owwwcx)
 
 Enter the take-home you want, yearly costs, weeks off, hours and billable share, and get the hourly and day rate you need. Exact decimals; you choose the set-aside percent and no tax rule is assumed. Runs on your computer. Python 3, no installs. Includes tests.
 
-### [CSV to vCard: Import a Contacts Spreadsheet into Your Phone (Offline Python)](https://kaizenai.duckdns.org/toolbox/csv_to_vcard)
+### [CSV to vCard: Import a Contacts Spreadsheet into Your Phone (Offline Python)](https://rohanalakhana.gumroad.com/l/zsijoz)
 
 Turn a contacts CSV with name, email, phone and company into one .vcf file that phones and mail apps import. Special characters handled, rows without a name skipped and counted. Runs on your computer with no account and no upload. Python 3, no installs. Includes tests.
 
-### [Expense Categorizer: Bank CSV to Monthly Category Totals (Offline Python)](https://kaizenai.duckdns.org/toolbox/expense_categorizer)
+### [Expense Categorizer: Bank CSV to Monthly Category Totals (Offline Python)](https://rohanalakhana.gumroad.com/l/gkttzq)
 
 Sort a bank or card CSV into groceries, fuel, dining, subscriptions, utilities or your own keyword categories and see monthly totals. Exact decimals, bad rows skipped and listed. Runs on your computer with no account and no upload. Python 3, no installs. Includes tests.
 
