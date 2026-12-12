@@ -104,7 +104,7 @@ Fix subtitle files without installing anything: shift timing, correct drift with
 
 Compare your resume with a job posting and see which important terms you cover, which are missing, and a coverage score. Private: both files stay on your computer. No account, no AI, Python 3, no installs. Includes tests.
 
-### [Resale Profit Calculator: Real Profit After Etsy, eBay and Payment Fees (Offline](https://kaizenai.duckdns.org/toolbox/resale_profit_calculator)
+### [Resale Profit Calculator: Real Profit After Etsy, eBay and Payment Fees (Offline](https://rohanalakhana.gumroad.com/l/azjcjp)
 
 Feed it a CSV of what you sell and see fees, real profit, margin and the lowest price that still hits your target margin. Presets for Etsy, eBay, Poshmark, Depop and your own site; edit them as fees change. Runs on your computer, no account, no upload. Python 3, no installs. Includes tests.
 
