@@ -100,7 +100,7 @@ Turn a CSV of links into clean UTM-tagged URLs in seconds. Lowercases and cleans
 
 Fix subtitle files without installing anything: shift timing, correct drift with a two-point resync, convert SRT to plain text or WebVTT, and check for overlaps. Runs on your computer, Python 3, no installs. Includes tests.
 
-### [Resume Keyword Matcher: See Which Job-Posting Terms Your Resume Is Missing (Offl](https://kaizenai.duckdns.org/toolbox/resume_keyword_matcher)
+### [Resume Keyword Matcher: See Which Job-Posting Terms Your Resume Is Missing (Offl](https://rohanalakhana.gumroad.com/l/ocywyq)
 
 Compare your resume with a job posting and see which important terms you cover, which are missing, and a coverage score. Private: both files stay on your computer. No account, no AI, Python 3, no installs. Includes tests.
 
