@@ -4,6 +4,10 @@ title: Products
 permalink: /products/
 ---
 
+### [Remote international client onboarding checklist for freelance web designers](https://rohanalakhana.gumroad.com/l/gzepga)
+
+This guide is for freelance web designers who work with international clients and want to streamline onboarding, set clear expectations, and manage cross‑border projects efficiently. It includes five focused sections and 15 actionable items that cover pre‑onboarding, initial contact, questionnaires, legal setup, and ongoing communication.
+
 ### [Mail Merge Drafts: Personalised Draft Files from a Template and CSV, Sends Nothi](https://rohanalakhana.gumroad.com/l/xjrnku)
 
 Write a template with placeholders, give it a CSV, get one reviewable draft per row. Reports missing values before writing anything so you never ship an empty name. Sends nothing. Runs on your computer, Python 3, no installs. Includes tests.
