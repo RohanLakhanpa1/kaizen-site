@@ -4,6 +4,10 @@ title: Products
 permalink: /products/
 ---
 
+### [Meal‑Prep Blueprint for Busy Parents with Dietary Restrictions – weekly planner ](https://rohanalakhana.gumroad.com/l/utbdfs)
+
+Busy parents with food allergies or special diets get a ready‑to‑use weekly meal‑prep system that includes four detailed sections, 20 actionable checklist items, and printable shopping‑list templates to simplify grocery trips and kitchen prep, helping them serve balanced meals without daily stress
+
 ### [Remote international client onboarding checklist for freelance web designers](https://rohanalakhana.gumroad.com/l/gzepga)
 
 This guide is for freelance web designers who work with international clients and want to streamline onboarding, set clear expectations, and manage cross‑border projects efficiently. It includes five focused sections and 15 actionable items that cover pre‑onboarding, initial contact, questionnaires, legal setup, and ongoing communication.
