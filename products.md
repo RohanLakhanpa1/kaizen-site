@@ -4,6 +4,14 @@ title: Products
 permalink: /products/
 ---
 
+### [First‑time freelance web designer client onboarding checklist](https://rohanalakhana.gumroad.com/l/fhtmug)
+
+A concise guide for new freelance web designers to onboard first international clients, covering pre‑onboarding prep, client contact, information gathering, scope definition, payment, and kickoff meeting with 12 actionable items and 6 sections.
+
+### [Entry‑Level Interview Success Workbook: Prep guide for recent graduates](https://rohanalakhana.gumroad.com/l/aeicv)
+
+For new graduates ready to land their first job, this workbook guides you through researching companies, mastering common questions, polishing your online presence, handling interview logistics, and crafting follow‑up emails, featuring 20 actionable checklists and clear tips for each stage.
+
 ### [Meal‑Prep Blueprint for Busy Parents with Dietary Restrictions – weekly planner ](https://rohanalakhana.gumroad.com/l/utbdfs)
 
 Busy parents with food allergies or special diets get a ready‑to‑use weekly meal‑prep system that includes four detailed sections, 20 actionable checklist items, and printable shopping‑list templates to simplify grocery trips and kitchen prep, helping them serve balanced meals without daily stress
