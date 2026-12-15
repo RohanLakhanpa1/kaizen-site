@@ -4,6 +4,14 @@ title: Products
 permalink: /products/
 ---
 
+### [weekly meal‑prep planner for keto families](https://rohanalakhana.gumroad.com/l/fchwb)
+
+This planner is for keto families who want a structured way to shop and prep meals efficiently; it includes a goal‑setting section, recipe library, shopping‑list template, prep schedule, and consistency tracker with 12 actionable items and practical tips.
+
+### [Accessibility starter checklist for small business websites](https://rohanalakhana.gumroad.com/l/prhdvg)
+
+Who it is for: small business owners who need a quick, practical way to improve website accessibility. This checklist offers 5 focused sections, each with 5 actionable items, and practical tips to guide you through the most impactful fixes.
+
 ### [First‑time freelance web designer client onboarding checklist](https://rohanalakhana.gumroad.com/l/fhtmug)
 
 A concise guide for new freelance web designers to onboard first international clients, covering pre‑onboarding prep, client contact, information gathering, scope definition, payment, and kickoff meeting with 12 actionable items and 6 sections.
