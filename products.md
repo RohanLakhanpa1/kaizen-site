@@ -4,6 +4,10 @@ title: Products
 permalink: /products/
 ---
 
+### [High‑School Exam Planner for Part‑Time Athletes](https://rohanalakhana.gumroad.com/l/vwzcfz)
+
+A study schedule guide that helps high‑school athletes balance training and exams, with weekly priority mapping, dedicated study blocks, high‑yield techniques, tech shortcuts, and recovery‑focused routines, featuring over 30 actionable items across 5 sections.
+
 ### [weekly meal‑prep planner for keto families](https://rohanalakhana.gumroad.com/l/fchwb)
 
 This planner is for keto families who want a structured way to shop and prep meals efficiently; it includes a goal‑setting section, recipe library, shopping‑list template, prep schedule, and consistency tracker with 12 actionable items and practical tips.
