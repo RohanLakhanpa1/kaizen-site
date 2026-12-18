@@ -4,6 +4,10 @@ title: Products
 permalink: /products/
 ---
 
+### [Weekly Meal‑Prep Planner for College Students on a Budget – affordable healthy c](https://rohanalakhana.gumroad.com/l/jxhssb)
+
+Designed for college students who want to eat healthy on a shoestring budget, this guide helps you set nutrition goals, choose simple recipes, create a master shopping list, shop efficiently, batch‑cook, portion, and store meals; includes 6 sections with 24 actionable checklist items and practical tips for each step, all in an easy‑to‑follow markdown format.
+
 ### [Quick-Start Accessibility Fixes for Small Business Websites](https://rohanalakhana.gumroad.com/l/huftua)
 
 Small business owners who just launched or redesigned their site can quickly make their pages accessible to all users; this checklist provides essential tasks such as color contrast, alt text, keyboard navigation, form accessibility, and proper headings, with 12 actionable items spread across five focused sections.
