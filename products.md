@@ -4,6 +4,10 @@ title: Products
 permalink: /products/
 ---
 
+### [Quick-Start Accessibility Fixes for Small Business Websites](https://rohanalakhana.gumroad.com/l/huftua)
+
+Small business owners who just launched or redesigned their site can quickly make their pages accessible to all users; this checklist provides essential tasks such as color contrast, alt text, keyboard navigation, form accessibility, and proper headings, with 12 actionable items spread across five focused sections.
+
 ### [High‑School Exam Planner for Part‑Time Athletes](https://rohanalakhana.gumroad.com/l/vwzcfz)
 
 A study schedule guide that helps high‑school athletes balance training and exams, with weekly priority mapping, dedicated study blocks, high‑yield techniques, tech shortcuts, and recovery‑focused routines, featuring over 30 actionable items across 5 sections.
