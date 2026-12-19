@@ -28,11 +28,11 @@ Log your drinks (date and millilitres) and see the total for each day and how ma
 
 List your expenses (date and amount) and see the total, number of purchases and average for each day of the week, and which day you spend the most. Dollar signs and commas are accepted. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Coupon Expiry Tracker: Which Coupons and Offers Expire Soonest, and Which You Mi](https://kaizenai.duckdns.org/toolbox/coupon_expiry_tracker)
+### [Coupon Expiry Tracker: Which Coupons and Offers Expire Soonest, and Which You Mi](https://rohanalakhana.gumroad.com/l/gibzyd)
 
 List your coupons, gift offers and promo codes with the store, the offer, the expiry date and whether you used it, and see what is still usable soonest first plus what expired unused. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Moving Task Tracker: Overdue and Open Tasks Before Move Day, from a Simple CSV (](https://kaizenai.duckdns.org/toolbox/moving_task_tracker)
+### [Moving Task Tracker: Overdue and Open Tasks Before Move Day, from a Simple CSV (](https://rohanalakhana.gumroad.com/l/ejzpam)
 
 List your moving to-dos (forward mail, book movers, cancel utilities) with a due date and whether each is done, and see what is overdue and what is still open, soonest first. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
