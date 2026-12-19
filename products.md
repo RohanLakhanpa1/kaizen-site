@@ -4,13 +4,9 @@ title: Products
 permalink: /products/
 ---
 
-### [Shared Expense Settle-Up: Who Owes Whom for Trips and Roommates, Fewest Payments](https://rohanalakhana.gumroad.com/l/owkhhq)
+### [Shared Expense Settle-Up: Who Owes Whom for Trips and Roommates, Fewest Payments](https://kaizenai.duckdns.org/toolbox/shared_expense_settle)
 
 List who paid what and who shared each cost, and get the fewest payments that settle everyone up, with cents handled exactly so totals always balance. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
-
-### [Weekly meal-prep planner for new moms with limited time](https://rohanalakhana.gumroad.com/l/itcyx)
-
-New moms juggling sleep and baby care can prepare balanced meals quickly using this planner; includes breakfast, lunch, dinner, snack plans, and shopping list templates for 12 checklist items across 5 sections.
 
 ### [Guest List Headcount: Confirmed People, Maybes and No-Replies Including Plus-One](https://rohanalakhana.gumroad.com/l/wjluh)
 
