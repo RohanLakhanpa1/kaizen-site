@@ -4,6 +4,10 @@ title: Products
 permalink: /products/
 ---
 
+### [Shared Expense Settle-Up: Who Owes Whom for Trips and Roommates, Fewest Payments](https://kaizenai.duckdns.org/toolbox/shared_expense_settle)
+
+List who paid what and who shared each cost, and get the fewest payments that settle everyone up, with cents handled exactly so totals always balance. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
+
 ### [Guest List Headcount: Confirmed People, Maybes and No-Replies Including Plus-One](https://rohanalakhana.gumroad.com/l/wjluh)
 
 List your invited guests with a group, their RSVP (yes, no, maybe or blank) and how many plus-ones they bring, and see the confirmed headcount, the maybes, who has not replied, who declined and confirmed totals per group. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
