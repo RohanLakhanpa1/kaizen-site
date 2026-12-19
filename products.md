@@ -4,11 +4,11 @@ title: Products
 permalink: /products/
 ---
 
-### [Guest List Headcount: Confirmed People, Maybes and No-Replies Including Plus-One](https://kaizenai.duckdns.org/toolbox/guest_list_headcount)
+### [Guest List Headcount: Confirmed People, Maybes and No-Replies Including Plus-One](https://rohanalakhana.gumroad.com/l/wjluh)
 
 List your invited guests with a group, their RSVP (yes, no, maybe or blank) and how many plus-ones they bring, and see the confirmed headcount, the maybes, who has not replied, who declined and confirmed totals per group. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Reorder Point Calculator: Days of Stock Left and Which Supplies to Reorder Now,](https://kaizenai.duckdns.org/toolbox/reorder_point_calculator)
+### [Reorder Point Calculator: Days of Stock Left and Which Supplies to Reorder Now,](https://rohanalakhana.gumroad.com/l/ifgmnn)
 
 List your stock items with the amount on hand, how much you use per day, the supplier lead time in days and an optional safety buffer, and see the days of stock left and which items are at or below their reorder point, lowest first. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
