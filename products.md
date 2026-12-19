@@ -12,19 +12,19 @@ List your invited guests with a group, their RSVP (yes, no, maybe or blank) and 
 
 List your stock items with the amount on hand, how much you use per day, the supplier lead time in days and an optional safety buffer, and see the days of stock left and which items are at or below their reorder point, lowest first. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Hourly to Salary Converter: Hourly Rate to Weekly, Monthly and Yearly Pay and Ba](https://kaizenai.duckdns.org/toolbox/hourly_salary_converter)
+### [Hourly to Salary Converter: Hourly Rate to Weekly, Monthly and Yearly Pay and Ba](https://rohanalakhana.gumroad.com/l/vvzobe)
 
 Type an hourly rate or a yearly salary, set your hours per week and paid weeks per year, and see the weekly, monthly and yearly pay (before tax). Rejects impossible hours or weeks instead of guessing. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes bundled tests.
 
-### [Net Worth Snapshot: Total Assets, Total Debts and Net Worth from a Simple CSV of](https://kaizenai.duckdns.org/toolbox/net_worth_snapshot)
+### [Net Worth Snapshot: Total Assets, Total Debts and Net Worth from a Simple CSV of](https://rohanalakhana.gumroad.com/l/fiipk)
 
 List your accounts and what you own or owe (checking, savings, car, loans, cards) with a balance and a type of asset or debt, and see total assets, total debts and your net worth. Dollar signs and commas are accepted. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Water Intake Log Summary: Daily Totals and Days You Met Your Own Goal from a Sim](https://kaizenai.duckdns.org/toolbox/water_intake_log_summary)
+### [Water Intake Log Summary: Daily Totals and Days You Met Your Own Goal from a Sim](https://rohanalakhana.gumroad.com/l/llysrv)
 
 Log your drinks (date and millilitres) and see the total for each day and how many days met the daily goal you set yourself. The goal is entirely yours; this is a log, not medical advice. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Weekday Spending Summary: Total, Count and Average Spend per Day of the Week fro](https://kaizenai.duckdns.org/toolbox/weekday_spending_summary)
+### [Weekday Spending Summary: Total, Count and Average Spend per Day of the Week fro](https://rohanalakhana.gumroad.com/l/wsoopc)
 
 List your expenses (date and amount) and see the total, number of purchases and average for each day of the week, and which day you spend the most. Dollar signs and commas are accepted. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
