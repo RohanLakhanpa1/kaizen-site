@@ -4,6 +4,38 @@ title: Products
 permalink: /products/
 ---
 
+### [Business Day Calculator: Count Working Days Between Dates or Add Business Days,](https://kaizenai.duckdns.org/toolbox/business_day_calculator)
+
+Count the business days between two dates, or find the date that is N business days after or before another date. Monday to Friday with an optional holiday file; lines that are not dates are skipped and listed. Useful for invoice due dates, delivery estimates and project deadlines. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample holiday file and bundled tests.
+
+### [Lease Notice Deadline: The Last Day to Give Notice Before Your Lease Ends, with](https://kaizenai.duckdns.org/toolbox/lease_notice_deadline)
+
+Enter the lease end date and the notice period and get the last day to deliver notice, with an option to allow extra days for mail, move a weekend deadline back to Friday, and show how many days are left. Arithmetic only, not legal advice; your lease and local rules decide how notice is given and counted. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes bundled tests.
+
+### [Payment Plan Schedule: Split a Total into Exact Monthly Payments with a Down Pay](https://kaizenai.duckdns.org/toolbox/payment_plan_schedule)
+
+Enter a total, a down payment and a number of monthly payments and get an exact payment schedule that always adds up to the total, with leftover cents on the last payment and month-end dates handled. A 0% plan: no interest or fees are added. Bad input gets a plain message. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes bundled tests.
+
+### [Sinking Fund Planner: How Much to Save Each Month for Insurance, Taxes, Gifts an](https://kaizenai.duckdns.org/toolbox/sinking_fund_planner)
+
+List the big bills you know are coming with their amounts and due dates and see how much to set aside each month for each one and in total. Monthly amounts round up so you never fall short, past-due items are listed separately, and bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
+
+### [Security Deposit Statement: Itemized Deductions, Total Deducted and Amount to Re](https://kaizenai.duckdns.org/toolbox/security_deposit_statement)
+
+Enter the deposit held and a CSV of deductions and get an itemized statement with the total deducted and the amount to return, with cents handled exactly. Rows with an empty item, unreadable amounts or extra cells are skipped and listed instead of guessed. Arithmetic only, not legal advice; check the rules where you live. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
+
+### [Pay Date Calendar: Your Next Weekly, Biweekly, Semimonthly or Monthly Pay Dates,](https://kaizenai.duckdns.org/toolbox/pay_date_calendar)
+
+Enter your first pay date and how often you are paid and get a list of upcoming pay dates. Handles semimonthly (15th and last day), monthly dates that do not exist in short months, and an option to move weekend pay dates back to Friday. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes bundled tests.
+
+### [Volunteer Hours Summary: Total Hours per Person and Grand Total for Schools, Clu](https://kaizenai.duckdns.org/toolbox/volunteer_hours_summary)
+
+Keep a CSV of who volunteered, when and for how long (1.5 or 1:30) and get total hours per person, event counts and a grand total. Rows with an empty name, impossible hours or extra cells are skipped and listed with their line number instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
+
+### [Prorated Rent Calculator: Partial First or Last Month by Real Days or a 30-Day M](https://kaizenai.duckdns.org/toolbox/prorated_rent_calculator)
+
+Enter the monthly rent and a move-in or move-out date and get the prorated rent for the partial month, using the real month length (leap years included) or a 30-day month. Cents are rounded half up and bad input gets a plain message. Arithmetic only, not legal advice; check your lease. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes bundled tests.
+
 ### [Shared Expense Settle-Up: Who Owes Whom for Trips and Roommates, Fewest Payments](https://kaizenai.duckdns.org/toolbox/shared_expense_settle)
 
 List who paid what and who shared each cost, and get the fewest payments that settle everyone up, with cents handled exactly so totals always balance. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
