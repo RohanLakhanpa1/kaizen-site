@@ -36,9 +36,13 @@ Keep a CSV of who volunteered, when and for how long (1.5 or 1:30) and get total
 
 Enter the monthly rent and a move-in or move-out date and get the prorated rent for the partial month, using the real month length (leap years included) or a 30-day month. Cents are rounded half up and bad input gets a plain message. Arithmetic only, not legal advice; check your lease. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes bundled tests.
 
-### [Shared Expense Settle-Up: Who Owes Whom for Trips and Roommates, Fewest Payments](https://kaizenai.duckdns.org/toolbox/shared_expense_settle)
+### [Shared Expense Settle-Up: Who Owes Whom for Trips and Roommates, Fewest Payments](https://rohanalakhana.gumroad.com/l/iodnpt)
 
 List who paid what and who shared each cost, and get the fewest payments that settle everyone up, with cents handled exactly so totals always balance. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
+
+### [Weekly meal-prep planner for new moms with limited time](https://rohanalakhana.gumroad.com/l/esvfa)
+
+New moms juggling sleep and baby care can prepare balanced meals quickly using this planner; includes breakfast, lunch, dinner, snack plans, and shopping list templates for 12 checklist items across 5 sections.
 
 ### [Guest List Headcount: Confirmed People, Maybes and No-Replies Including Plus-One](https://rohanalakhana.gumroad.com/l/wjluh)
 
