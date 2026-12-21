@@ -4,27 +4,27 @@ title: Products
 permalink: /products/
 ---
 
-### [Business Day Calculator: Count Working Days Between Dates or Add Business Days,](https://kaizenai.duckdns.org/toolbox/business_day_calculator)
+### [Business Day Calculator: Count Working Days Between Dates or Add Business Days,](https://rohanalakhana.gumroad.com/l/ceqyg)
 
 Count the business days between two dates, or find the date that is N business days after or before another date. Monday to Friday with an optional holiday file; lines that are not dates are skipped and listed. Useful for invoice due dates, delivery estimates and project deadlines. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample holiday file and bundled tests.
 
-### [Lease Notice Deadline: The Last Day to Give Notice Before Your Lease Ends, with](https://kaizenai.duckdns.org/toolbox/lease_notice_deadline)
+### [Lease Notice Deadline: The Last Day to Give Notice Before Your Lease Ends, with](https://rohanalakhana.gumroad.com/l/vmkhae)
 
 Enter the lease end date and the notice period and get the last day to deliver notice, with an option to allow extra days for mail, move a weekend deadline back to Friday, and show how many days are left. Arithmetic only, not legal advice; your lease and local rules decide how notice is given and counted. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes bundled tests.
 
-### [Payment Plan Schedule: Split a Total into Exact Monthly Payments with a Down Pay](https://kaizenai.duckdns.org/toolbox/payment_plan_schedule)
+### [Payment Plan Schedule: Split a Total into Exact Monthly Payments with a Down Pay](https://rohanalakhana.gumroad.com/l/dubxaa)
 
 Enter a total, a down payment and a number of monthly payments and get an exact payment schedule that always adds up to the total, with leftover cents on the last payment and month-end dates handled. A 0% plan: no interest or fees are added. Bad input gets a plain message. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes bundled tests.
 
-### [Sinking Fund Planner: How Much to Save Each Month for Insurance, Taxes, Gifts an](https://kaizenai.duckdns.org/toolbox/sinking_fund_planner)
+### [Sinking Fund Planner: How Much to Save Each Month for Insurance, Taxes, Gifts an](https://rohanalakhana.gumroad.com/l/kgvfmn)
 
 List the big bills you know are coming with their amounts and due dates and see how much to set aside each month for each one and in total. Monthly amounts round up so you never fall short, past-due items are listed separately, and bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Security Deposit Statement: Itemized Deductions, Total Deducted and Amount to Re](https://kaizenai.duckdns.org/toolbox/security_deposit_statement)
+### [Security Deposit Statement: Itemized Deductions, Total Deducted and Amount to Re](https://rohanalakhana.gumroad.com/l/qcdzbj)
 
 Enter the deposit held and a CSV of deductions and get an itemized statement with the total deducted and the amount to return, with cents handled exactly. Rows with an empty item, unreadable amounts or extra cells are skipped and listed instead of guessed. Arithmetic only, not legal advice; check the rules where you live. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Pay Date Calendar: Your Next Weekly, Biweekly, Semimonthly or Monthly Pay Dates,](https://kaizenai.duckdns.org/toolbox/pay_date_calendar)
+### [Pay Date Calendar: Your Next Weekly, Biweekly, Semimonthly or Monthly Pay Dates,](https://rohanalakhana.gumroad.com/l/tgovux)
 
 Enter your first pay date and how often you are paid and get a list of upcoming pay dates. Handles semimonthly (15th and last day), monthly dates that do not exist in short months, and an option to move weekend pay dates back to Friday. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes bundled tests.
 
