@@ -4,18 +4,6 @@ title: Products
 permalink: /products/
 ---
 
-### [Website Basics Audit: Local JSON Report of Six HTML Checks (Python)](https://rohanalakhana.gumroad.com/l/savnjy)
-
-Run a small service on your own computer, send it a web address and get a JSON report: page title, meta description, mobile viewport, language, one H1 and image alt text. Basic checks only, not Lighthouse. Python 3, no installs. Includes tests.
-
-### [Meeting Action Item Extractor: Pull Owners, Due Dates and Overdue Items Out of M](https://rohanalakhana.gumroad.com/l/glxrri)
-
-Point it at a text or Markdown file of meeting notes and it pulls out the action items: lines starting with ACTION:, TODO: or AI:, and checkbox lines. Write the owner as @name and the date as "by 2026-03-14" and it groups open items by owner, puts the earliest due date first and marks overdue ones, then lists finished items. Dates that are not real dates are listed so you can fix them. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample notes file and bu
-
-### [Invoice Number Gap Finder: Find Missing and Duplicate Invoice Numbers in a CSV,](https://kaizenai.duckdns.org/toolbox/invoice_number_gap_finder)
-
-Export your invoice numbers to a CSV and find the numbers missing from the sequence and any used more than once. Works with prefixes such as INV-0007 or 2026/015 and checks each prefix as its own run, keeping zero padding. Useful before a bookkeeping review or tax filing. Values with no number at the end are skipped and listed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
-
 ### [Business Day Calculator: Count Working Days Between Dates or Add Business Days,](https://rohanalakhana.gumroad.com/l/ceqyg)
 
 Count the business days between two dates, or find the date that is N business days after or before another date. Monday to Friday with an optional holiday file; lines that are not dates are skipped and listed. Useful for invoice due dates, delivery estimates and project deadlines. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample holiday file and bundled tests.
