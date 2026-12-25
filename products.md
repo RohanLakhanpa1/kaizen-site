@@ -92,11 +92,11 @@ List your coupons, gift offers and promo codes with the store, the offer, the ex
 
 List your moving to-dos (forward mail, book movers, cancel utilities) with a due date and whether each is done, and see what is overdue and what is still open, soonest first. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Grocery Budget Tracker: Weekly Spend vs Your Budget from a Simple List of Shoppi](https://kaizenai.duckdns.org/toolbox/grocery_budget_tracker)
+### [Grocery Budget Tracker: Weekly Spend vs Your Budget from a Simple List of Shoppi](https://rohanalakhana.gumroad.com/l/ywbasx)
 
 List your shopping trips (date, store, amount) and see what you spent each week against the weekly budget you set, flagged over or under, plus your weekly average. Dollar signs and commas are accepted. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Holiday Card List Tracker: Who Still Needs a Card This Year and Who Sent You One](https://kaizenai.duckdns.org/toolbox/holiday_card_list_tracker)
+### [Holiday Card List Tracker: Who Still Needs a Card This Year and Who Sent You One](https://rohanalakhana.gumroad.com/l/ewgjyp)
 
 Keep a CSV of the people on your card list with their address, the last year you sent them a card and the last year they sent you one. See who still needs a card this year, with the people who sent you one marked. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
