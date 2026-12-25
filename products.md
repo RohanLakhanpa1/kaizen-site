@@ -4,15 +4,15 @@ title: Products
 permalink: /products/
 ---
 
-### [Website Basics Audit: Local JSON Report of Six HTML Checks (Python)](https://kaizenai.duckdns.org/toolbox/website_basics_audit)
+### [Website Basics Audit: Local JSON Report of Six HTML Checks (Python)](https://rohanalakhana.gumroad.com/l/vslisl)
 
 Run a small service on your own computer, send it a web address and get a JSON report: page title, meta description, mobile viewport, language, one H1 and image alt text. Basic checks only, not Lighthouse. Python 3, no installs. Includes tests.
 
-### [Meeting Action Item Extractor: Pull Owners, Due Dates and Overdue Items Out of M](https://kaizenai.duckdns.org/toolbox/meeting_action_item_extractor)
+### [Meeting Action Item Extractor: Pull Owners, Due Dates and Overdue Items Out of M](https://rohanalakhana.gumroad.com/l/bfndv)
 
 Point it at a text or Markdown file of meeting notes and it pulls out the action items: lines starting with ACTION:, TODO: or AI:, and checkbox lines. Write the owner as @name and the date as "by 2026-03-14" and it groups open items by owner, puts the earliest due date first and marks overdue ones, then lists finished items. Dates that are not real dates are listed so you can fix them. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample notes file and bu
 
-### [Invoice Number Gap Finder: Find Missing and Duplicate Invoice Numbers in a CSV,](https://kaizenai.duckdns.org/toolbox/invoice_number_gap_finder)
+### [Invoice Number Gap Finder: Find Missing and Duplicate Invoice Numbers in a CSV,](https://rohanalakhana.gumroad.com/l/fuyjo)
 
 Export your invoice numbers to a CSV and find the numbers missing from the sequence and any used more than once. Works with prefixes such as INV-0007 or 2026/015 and checks each prefix as its own run, keeping zero padding. Useful before a bookkeeping review or tax filing. Values with no number at the end are skipped and listed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
@@ -40,7 +40,7 @@ Enter the deposit held and a CSV of deductions and get an itemized statement wit
 
 Enter your first pay date and how often you are paid and get a list of upcoming pay dates. Handles semimonthly (15th and last day), monthly dates that do not exist in short months, and an option to move weekend pay dates back to Friday. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes bundled tests.
 
-### [Volunteer Hours Summary: Total Hours per Person and Grand Total for Schools, Clu](https://kaizenai.duckdns.org/toolbox/volunteer_hours_summary)
+### [Volunteer Hours Summary: Total Hours per Person and Grand Total for Schools, Clu](https://rohanalakhana.gumroad.com/l/nfwudr)
 
 Keep a CSV of who volunteered, when and for how long (1.5 or 1:30) and get total hours per person, event counts and a grand total. Rows with an empty name, impossible hours or extra cells are skipped and listed with their line number instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
