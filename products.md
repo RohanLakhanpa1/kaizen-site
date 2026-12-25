@@ -44,9 +44,13 @@ Enter your first pay date and how often you are paid and get a list of upcoming 
 
 Keep a CSV of who volunteered, when and for how long (1.5 or 1:30) and get total hours per person, event counts and a grand total. Rows with an empty name, impossible hours or extra cells are skipped and listed with their line number instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Prorated Rent Calculator: Partial First or Last Month by Real Days or a 30-Day M](https://kaizenai.duckdns.org/toolbox/prorated_rent_calculator)
+### [Prorated Rent Calculator: Partial First or Last Month by Real Days or a 30-Day M](https://rohanalakhana.gumroad.com/l/drgjga)
 
 Enter the monthly rent and a move-in or move-out date and get the prorated rent for the partial month, using the real month length (leap years included) or a 30-day month. Cents are rounded half up and bad input gets a plain message. Arithmetic only, not legal advice; check your lease. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes bundled tests.
+
+### [Midterm Crash Course Planner for Undergraduate Math](https://rohanalakhana.gumroad.com/l/ggbgkj)
+
+A focused, step‑by‑step guide for undergrad math students balancing coursework and jobs, enabling them to map exams, allocate study blocks, employ active learning, loop revisions, and manage stress, featuring 20+ actionable items across 5 organized sections.
 
 ### [Shared Expense Settle-Up: Who Owes Whom for Trips and Roommates, Fewest Payments](https://rohanalakhana.gumroad.com/l/iodnpt)
 
