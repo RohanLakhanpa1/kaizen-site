@@ -100,11 +100,11 @@ List your shopping trips (date, store, amount) and see what you spent each week 
 
 Keep a CSV of the people on your card list with their address, the last year you sent them a card and the last year they sent you one. See who still needs a card this year, with the people who sent you one marked. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Event Budget vs Actual: Totals per Category and Overspend Flags for a Party, Wed](https://kaizenai.duckdns.org/toolbox/event_budget_vs_actual)
+### [Event Budget vs Actual: Totals per Category and Overspend Flags for a Party, Wed](https://rohanalakhana.gumroad.com/l/cxstje)
 
 List each item of your party, wedding or fundraiser with a category, what you budgeted and what you actually spent, and see totals per category and overall with overspend flagged. Dollar signs and thousands commas are accepted. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Pet Care Reminder: Which Vaccines, Flea Tablets and Grooming Tasks Are Due or Ov](https://kaizenai.duckdns.org/toolbox/pet_care_reminder)
+### [Pet Care Reminder: Which Vaccines, Flea Tablets and Grooming Tasks Are Due or Ov](https://rohanalakhana.gumroad.com/l/vvqmtj)
 
 List your pets' recurring tasks (vaccines, flea and worm tablets, nail trims, grooming) with the date last done and how many days apart, and see what is due or overdue, most overdue first. Optionally look ahead N days. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
