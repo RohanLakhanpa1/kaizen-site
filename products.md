@@ -164,11 +164,11 @@ List what you bought, when, and the store's return window in days, and see each 
 
 Keep a CSV of names and birthdays and see whose birthday is in the next 30 days (you choose), how many days away it is and the age they will turn. Works across the new year, and Feb 29 birthdays are celebrated on Feb 28 in non-leap years. Unreadable rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Rent Payment Ledger: Who Has Paid Rent This Month and Who Is Short, for Small La](https://kaizenai.duckdns.org/toolbox/rent_payment_ledger)
+### [Rent Payment Ledger: Who Has Paid Rent This Month and Who Is Short, for Small La](https://rohanalakhana.gumroad.com/l/dzdkko)
 
 List your tenants and their monthly rent in one CSV and the payments you receive in another, pick a month, and see who is paid up, who is short by how much, and the total still owed. Split payments in a month are added up, overpayments are shown, and payments from names not on your tenant list are called out instead of lost. Exact to the cent. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes sample files and bundled tests. Not legal advice.
 
-### [Sleep Log Summary: Average Sleep, Best and Worst Nights and Nights on Target fro](https://kaizenai.duckdns.org/toolbox/sleep_log_summary)
+### [Sleep Log Summary: Average Sleep, Best and Worst Nights and Nights on Target fro](https://rohanalakhana.gumroad.com/l/tadrfu)
 
 Log when you went to bed and woke up and see your average hours of sleep, your best and worst nights and how many nights hit the target you set. Bedtimes before midnight are handled correctly, impossible times are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests. A personal log, not medical advice.
 
