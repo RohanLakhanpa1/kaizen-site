@@ -108,7 +108,7 @@ List each item of your party, wedding or fundraiser with a category, what you bu
 
 List your pets' recurring tasks (vaccines, flea and worm tablets, nail trims, grooming) with the date last done and how many days apart, and see what is due or overdue, most overdue first. Optionally look ahead N days. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Seller Fee Profit Calculator: Profit and Margin per Sale After Fees, Shipping an](https://kaizenai.duckdns.org/toolbox/seller_fee_profit_calculator)
+### [Seller Fee Profit Calculator: Profit and Margin per Sale After Fees, Shipping an](https://rohanalakhana.gumroad.com/l/nsuvpl)
 
 Keep a CSV of your sales (price, what the item cost you, shipping you paid and the fee percent and flat fee) and see the real profit and margin on each sale and in total, worst first. Fees can be set once or per row. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
