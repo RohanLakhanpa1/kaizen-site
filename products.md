@@ -124,11 +124,11 @@ Keep a CSV of what you lent, who has it, when, and whether it came back, and see
 
 List your belongings with the room and what they are worth in one CSV and see the total value, the value per room and your most valuable items. Rows with a bad value or date are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests. A personal list to help with insurance paperwork: keep receipts and photos separately.
 
-### [Client Hours Invoice Summary: Hours and Amount per Client for a Month from a Sim](https://kaizenai.duckdns.org/toolbox/client_hours_invoice_summary)
+### [Client Hours Invoice Summary: Hours and Amount per Client for a Month from a Sim](https://rohanalakhana.gumroad.com/l/ueydyu)
 
 Log your time entries (date, client, hours and an optional rate) in one CSV and get hours and amount per client for the month you choose plus a total, ready to copy into an invoice. A default rate covers rows with no rate; impossible hours and bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Vehicle Maintenance Reminder: Which Car Service Tasks Are Due by Miles or Months](https://kaizenai.duckdns.org/toolbox/vehicle_maintenance_reminder)
+### [Vehicle Maintenance Reminder: Which Car Service Tasks Are Due by Miles or Months](https://rohanalakhana.gumroad.com/l/fbdzxv)
 
 List your car's service tasks with how often each is due (miles, months or both), when you last did it and the odometer then, give today's odometer, and see what is due or overdue and by how much. Month-end dates are handled and bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests. Follow your owner's manual for real intervals.
 
