@@ -136,15 +136,15 @@ List your car's service tasks with how often each is due (miles, months or both)
 
 List your gift cards and store credits with their balance and expiry date (or none) and see your total usable balance, which cards expire in the next days you choose and which have already expired. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests. Check each store's terms: some cards cannot expire.
 
-### [Plant Watering Schedule: Which Houseplants Need Water Today and When the Rest Ar](https://kaizenai.duckdns.org/toolbox/plant_watering_schedule)
+### [Plant Watering Schedule: Which Houseplants Need Water Today and When the Rest Ar](https://rohanalakhana.gumroad.com/l/xchda)
 
 List your plants, how often each needs water and when you last watered it, and see which are overdue, which are due today and when the others are due, soonest first. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Event RSVP Counter: Confirmed Headcount with Plus-Ones, Maybes, Declines and Who](https://kaizenai.duckdns.org/toolbox/event_rsvp_counter)
+### [Event RSVP Counter: Confirmed Headcount with Plus-Ones, Maybes, Declines and Who](https://rohanalakhana.gumroad.com/l/fktdsui)
 
 Keep guests, their answer (yes, no, maybe or blank) and how many extra people they are bringing in one CSV, and see the confirmed headcount including plus-ones, the maybes, the declines and exactly who has not answered yet. Impossible rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Package Delivery Tracker: Which Online Orders Are Overdue, Due Soon or Arrived,](https://kaizenai.duckdns.org/toolbox/package_delivery_tracker)
+### [Package Delivery Tracker: Which Online Orders Are Overdue, Due Soon or Arrived,](https://rohanalakhana.gumroad.com/l/hcyttx)
 
 List your online orders with the expected delivery date and whether each has arrived, and see what is overdue, what is due in the next few days (you choose how many), what is later and what has arrived. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
