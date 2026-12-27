@@ -132,7 +132,7 @@ Log your time entries (date, client, hours and an optional rate) in one CSV and 
 
 List your car's service tasks with how often each is due (miles, months or both), when you last did it and the odometer then, give today's odometer, and see what is due or overdue and by how much. Month-end dates are handled and bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests. Follow your owner's manual for real intervals.
 
-### [Gift Card Balance Tracker: Total Balance, Cards Expiring Soon and Expired Cards,](https://kaizenai.duckdns.org/toolbox/gift_card_balance_tracker)
+### [Gift Card Balance Tracker: Total Balance, Cards Expiring Soon and Expired Cards,](https://rohanalakhana.gumroad.com/l/hnzosw)
 
 List your gift cards and store credits with their balance and expiry date (or none) and see your total usable balance, which cards expire in the next days you choose and which have already expired. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests. Check each store's terms: some cards cannot expire.
 
