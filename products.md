@@ -116,11 +116,11 @@ Keep a CSV of your sales (price, what the item cost you, shipping you paid and t
 
 List each ingredient with the package price, the package size and how much the recipe uses (same unit on each row) and get the cost of every ingredient, the recipe total and the cost per serving for the number of servings you give. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Lending Tracker: What You Lent Out, to Whom and for How Many Days, Longest First](https://kaizenai.duckdns.org/toolbox/lending_tracker)
+### [Lending Tracker: What You Lent Out, to Whom and for How Many Days, Longest First](https://rohanalakhana.gumroad.com/l/yrffj)
 
 Keep a CSV of what you lent, who has it, when, and whether it came back, and see everything still out with the number of days, longest first. Optionally show only items out longer than N days. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Home Inventory Value List: Total Value, Value per Room and Most Valuable Items f](https://kaizenai.duckdns.org/toolbox/home_inventory_value_list)
+### [Home Inventory Value List: Total Value, Value per Room and Most Valuable Items f](https://rohanalakhana.gumroad.com/l/kebqw)
 
 List your belongings with the room and what they are worth in one CSV and see the total value, the value per room and your most valuable items. Rows with a bad value or date are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests. A personal list to help with insurance paperwork: keep receipts and photos separately.
 
