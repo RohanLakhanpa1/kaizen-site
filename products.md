@@ -112,7 +112,7 @@ List your pets' recurring tasks (vaccines, flea and worm tablets, nail trims, gr
 
 Keep a CSV of your sales (price, what the item cost you, shipping you paid and the fee percent and flat fee) and see the real profit and margin on each sale and in total, worst first. Fees can be set once or per row. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Recipe Cost per Serving: What a Recipe Costs in Total and per Serving from Packa](https://kaizenai.duckdns.org/toolbox/recipe_cost_per_serving)
+### [Recipe Cost per Serving: What a Recipe Costs in Total and per Serving from Packa](https://rohanalakhana.gumroad.com/l/ritws)
 
 List each ingredient with the package price, the package size and how much the recipe uses (same unit on each row) and get the cost of every ingredient, the recipe total and the cost per serving for the number of servings you give. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
