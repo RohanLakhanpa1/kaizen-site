@@ -148,7 +148,7 @@ Keep guests, their answer (yes, no, maybe or blank) and how many extra people th
 
 List your online orders with the expected delivery date and whether each has arrived, and see what is overdue, what is due in the next few days (you choose how many), what is later and what has arrived. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Thank-You Note Tracker: Who Still Needs a Note for a Gift, Oldest First, from a](https://kaizenai.duckdns.org/toolbox/thank_you_note_tracker)
+### [Thank-You Note Tracker: Who Still Needs a Note for a Gift, Oldest First, from a](https://rohanalakhana.gumroad.com/l/chcdq)
 
 Keep a CSV of gifts you received, who they were from and whether you have thanked them, and see who still needs a thank-you note, oldest first, with how many days ago the gift arrived. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
