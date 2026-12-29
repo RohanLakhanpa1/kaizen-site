@@ -152,7 +152,7 @@ List your online orders with the expected delivery date and whether each has arr
 
 Keep a CSV of gifts you received, who they were from and whether you have thanked them, and see who still needs a thank-you note, oldest first, with how many days ago the gift arrived. Bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Utility Bill Tracker: Average, Latest Change and Highest Month per Utility from](https://kaizenai.duckdns.org/toolbox/utility_bill_tracker)
+### [Utility Bill Tracker: Average, Latest Change and Highest Month per Utility from](https://rohanalakhana.gumroad.com/l/qzwsqa)
 
 Log your monthly electric, water, gas or internet bills in one CSV and see the average per utility, how the latest month compares with the one before it and which month was the highest. Two bills in the same month are added together, bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
