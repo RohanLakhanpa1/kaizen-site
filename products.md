@@ -156,7 +156,7 @@ Keep a CSV of gifts you received, who they were from and whether you have thanke
 
 Log your monthly electric, water, gas or internet bills in one CSV and see the average per utility, how the latest month compares with the one before it and which month was the highest. Two bills in the same month are added together, bad rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests.
 
-### [Return Deadline Tracker: See Which Holiday Purchases Are Still Returnable and Ho](https://kaizenai.duckdns.org/toolbox/return_deadline_tracker)
+### [Return Deadline Tracker: See Which Holiday Purchases Are Still Returnable and Ho](https://rohanalakhana.gumroad.com/l/ohaiog)
 
 List what you bought, when, and the store's return window in days, and see each return deadline, how many days are left and what has already expired, soonest first. Optionally show only items due within N days. Unreadable or impossible rows are flagged instead of guessed. Python 3 standard library only, runs on your computer, nothing is uploaded. Includes a sample file and bundled tests. It only does the date arithmetic: always check the store's actual policy.
 
